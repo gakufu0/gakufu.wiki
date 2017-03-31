@@ -9,3 +9,4 @@
 |/[:userid]/follower/|GET|application/json|N/A|json{follower}|[:userid]に該当するユーザーがフォローされているアカウントをすべて返します|
 |/[:userid]/notice/|GET|application/json|N/A|json{notification}|[:userid]に該当するユーザーに対する通知を30件まで取得します。|
 |/[:userid]/history/|GET|application/json|N/A|json{histroy}|[:userid]に該当するユーザーの履歴を20件まで取得します。|
+|/[:userid]/creating|GET|application/json|N/A|json{[]creating...}|[:userid]に該当するユーザーの履歴を20件まで取得します。|
