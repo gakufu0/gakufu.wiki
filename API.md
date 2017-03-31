@@ -1,4 +1,11 @@
 # サーバーAPI
+### ユーザー関連
+|API|メソッド|Content-Type|リクエスト|レスポンス|説明|
+|:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
+|/createuser/|POST|app/json|json{<br>username : str,<br>password : str<br>}|200 or 404|ユーザーを作成します。|
+|/checkuser/|POST|app/json|json{<br>username : str,<br>password : str<br>}|200 or 404|ユーザー認証を行います。|
+
+### データ関連
 |API|メソッド|Content-Type|リクエスト|レスポンス|説明|
 |:-----------|:-----------|:-----------|:-----------|:-----------|:-----------|
 |/music/|GET|app/json|N/A|json{[]music...}|登録されている楽譜をすべて返します。おおくなってくるとやばそうです。|
